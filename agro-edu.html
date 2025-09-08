@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro-Edu MVP - JOMPO Digital Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Agro-Edu MVP</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="agro-edu.html">Agro-Edu</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Select Your Language</h2>
+    <select id="languageSelector">
+      <option value="en">English</option>
+      <option value="sw">Swahili</option>
+      <option value="fr">French</option>
+      <option value="ar">Arabic</option>
+    </select>
+
+    <section class="courses">
+      <div class="course-card" onclick="openCourse('agronomy')">
+        <h3 id="agronomy-title">Agronomy</h3>
+        <p id="agronomy-desc"></p>
+      </div>
+      <div class="course-card" onclick="openCourse('irrigation')">
+        <h3 id="irrigation-title">Irrigation</h3>
+        <p id="irrigation-desc"></p>
+      </div>
+      <div class="course-card" onclick="openCourse('agribusiness')">
+        <h3 id="agribusiness-title">Agri-Business</h3>
+        <p id="agribusiness-desc"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="courseModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-text"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 JOMPO Digital Solutions</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
